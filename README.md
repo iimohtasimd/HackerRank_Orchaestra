@@ -1,52 +1,71 @@
 # 🧠 Multi-Domain Support Triage Agent
 
-An intelligent AI-powered triage system that automatically classifies user queries into multiple domains such as HackerRank, Claude-related prompts, and Visa support. It then routes each query to the correct pipeline, retrieves relevant information from a corpus, and generates an explained response with confidence scoring.
+A production-style AI triage system that automatically classifies user queries into multiple domains (HackerRank, Claude, Visa Support, etc.), routes them to specialized pipelines, retrieves relevant knowledge from a structured corpus, and generates explainable responses with confidence scoring.
 
-Built for hackathons to demonstrate **classification, retrieval, routing, and explainable AI in a modular architecture**.
-
----
-
-## 🚀 Features
-
-- 🔍 **Multi-Domain Classification**  
-  Automatically detects whether a query belongs to HackerRank, Claude, Visa, or general support.
-
-- 🧠 **Intelligent Routing System**  
-  Routes queries to the correct domain-specific processing pipeline.
-
-- 📊 **Confidence Scoring**  
-  Provides confidence values for predictions to improve transparency.
-
-- 🧾 **Explainable AI Output**  
-  Explains why a specific category and answer were selected.
-
-- ⚡ **Fast Retrieval System**  
-  Uses a pre-built corpus for quick and relevant responses.
-
-- 🧩 **Modular Design**  
-  Easy to extend with new domains and datasets.
+This project demonstrates a complete **end-to-end AI pipeline: Classification → Routing → Retrieval → Generation → Explainability.**
 
 ---
 
-## 🏗️ Project Structure
+## 🚀 Key Highlights
 
-```bash
+- 🔍 **Real-time Multi-Domain Classification**
+  Automatically detects query intent across technical, conversational, and support domains.
+
+- 🧠 **Intelligent Routing Engine**
+  Dynamically routes queries to the correct domain-specific knowledge pipeline.
+
+- 📊 **Confidence-Based Predictions**
+  Each response includes confidence scores to measure prediction reliability.
+
+- 🧾 **Explainable AI Layer**
+  Every decision is accompanied by reasoning for transparency.
+
+- ⚡ **Corpus-Based Retrieval System**
+  Uses domain-specific knowledge files for grounded responses (reduces hallucination).
+
+- 🧩 **Highly Modular Architecture**
+  Easily extendable to new domains like Finance, Medical, Legal, etc.
+
+---
+
+## 🏗️ System Architecture
+
+```text id="arch1"
+User Query
+   ↓
+Preprocessing Layer
+   ↓
+Domain Classifier (ML / Rule / Embedding based)
+   ↓
+Routing Engine
+   ↓
+Domain Corpus Retrieval (Hackerrank / Claude / Visa)
+   ↓
+Response Generator
+   ↓
+Confidence Scoring + Explanation Layer
+   ↓
+Final Output (CSV + Logs)
+
+
+📂 Project Structure
+
 .
-├── main.py                      # Core AI triage pipeline (classification + routing + response generation)
-├── setup_corpus.py             # Web scraper to build domain knowledge base
+├── main.py                      # Core triage pipeline (classification + routing + response generation)
+├── setup_corpus.py             # Scrapes and builds domain-specific knowledge base
 
 ├── data/
-│   ├── corpus/                 # Knowledge base (generated automatically)
-│   │   ├── hackerrank.txt      # HackerRank documentation
-│   │   ├── claude.txt          # Claude-related knowledge
-│   │   ├── visa.txt            # Visa support knowledge
+│   ├── corpus/                 # Knowledge base used for retrieval
+│   │   ├── hackerrank.txt      # Coding / DSA domain knowledge
+│   │   ├── claude.txt          # AI / assistant-related knowledge
+│   │   ├── visa.txt            # Immigration / visa support data
 │   │   ├── doc1.txt            # Additional scraped documents
 │   │   ├── doc2.txt
 │   │   └── doc3.txt
 │
-│   ├── support_tickets.csv     # Main input dataset
-│   └── sample_support_tickets.csv  # Test dataset
+│   ├── support_tickets.csv     # Primary input dataset (real test cases)
+│   └── sample_support_tickets.csv  # Secondary test dataset
 
-├── output.csv                  # Predictions for support_tickets.csv
-├── sample_output.csv           # Predictions for sample dataset
-└── log.txt                     # Execution logs and debugging traces
+├── output.csv                  # Final model predictions
+├── sample_output.csv           # Sample run output
+└── log.txt                     # Full execution logs + debugging trace
