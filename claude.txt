@@ -1,0 +1,1119 @@
+
+
+============================================================[SOURCE: https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained]
+This article is about our commercial products such as Claude for Work and the Anthropic API. For our consumer products such as Claude Free, Pro, Max and when accounts from those plans use Claude Code, see here.
+Anthropic is committed to the safety and security of our users' information and maintains the following compliance credentials:
+HIPAA-ready configuration (BAA available)
+ISO 27001:2022 (Information Security Management)
+ISO/IEC 42001:2023 (AI Management Systems)
+SOC 2 Type I & Type II
+For more information and to request copies of our compliance documentation, please visit our Trust Portal.
+
+[SOURCE: https://support.claude.com/en/articles/10023638-why-am-i-receiving-an-output-blocked-by-content-filtering-policy-error]
+Some Claude users may encounter refusals or errors with the message ‘Output blocked by content filtering policy’. These refusals do not reflect Anthropic’s judgments about the propriety of any content. Instead, they generally arise from Anthropic’s efforts to prevent Claude from being used to replicate or regurgitate pre-existing materials. Anthropic takes these steps because Claude’s purpose is to generate new content and ideas, not to reproduce content that already exists. We also prohibit in our terms and policies use of our services in ways that infringe, misappropriate, or violate intellectual property or other legal rights.
+We’re mindful that some users may encounter these refusals or errors when they aren’t intending for Claude to replicate or regurgitate anything. We know this can be frustrating, and welcome your feedback and insights as we iterate on our tooling to improve our users’ experiences with our services.
+Conversely, if you are receiving these messages because you are trying to elicit copyrighted content, we may warn you or, in cases of repeat violations, suspend or terminate your account.
+
+[SOURCE: https://support.claude.com/en/articles/10023646-i-think-a-user-is-infringing-my-copyright-or-other-intellectual-property-how-do-i-report-it]
+If you believe someone is infringing your intellectual property rights, you can send us notice of the infringement and we’ll take appropriate action, which may include suspension or termination of the accounts of repeat copyright infringers. Notices can be submitted through this form or by mail to the address below:
+Anthropic PBC
+548 Market Street
+PMB 90375
+San Francisco, CA 94104-5401
+Attn: Legal / Copyright Agent
+Written claims concerning copyright infringement must contain the following information:
+A physical or electronic signature of the person authorized to act on behalf of the owner of the copyright interest;
+A description of the copyrighted work that you allege has been infringed upon;
+A description of where the material that you alleged is infringing is located on the platform;
+Your address, telephone number, and e-mail address;
+A statement by you that you have a good-faith belief that the disputed use is not authorized by the copyright owner, its agent, or the law; and
+A statement by you, made under penalty of perjury, that the above information in your notice is accurate and that you are the copyright owner or authorized to act on the copyright owner’s behalf.
+For questions, please email [email protected] or call (415) 326-6303.
+
+[SOURCE: https://support.claude.com/en/articles/10035659-where-can-i-learn-more-about-anthropic-s-privacy-practices]
+Anthropic respects the privacy of everyone that engages with our products! For more information about our privacy practices please visit our Privacy Center.
+Anthropic respects the privacy of everyone that engages with our products! For more information about our privacy practices please visit our Privacy Center.
+
+[SOURCE: https://support.claude.com/en/articles/10065433-install-claude-desktop]
+The Claude desktop apps bring Claude's capabilities directly to your computer, allowing for seamless integration with your workflow.
+System Requirements
+macOS: macOS 11 (Big Sur) or higher
+Windows: Windows 10 or higher
+Installation Steps
+Visit the Claude downloads page.
+Select the appropriate version for your operating system:
+For Mac users: Click "macOS"
+For Windows users: Click "Windows"
+Once the download is completed:
+Open the file to complete installation.
+Launch Claude from your Applications folder (Mac) or Start menu (Windows).
+Sign in with your account to get started.
+Desktop extensions
+Desktop extensions transform how you connect Claude to your desktop applications and data. Similar to browser extensions, these secure, installable packages let you:
+Connect Claude to your desktop apps with one click: Install extensions that integrate with your local files, calendars, emails, and messaging apps.
+Access a curated directory of extensions: Browse verified extensions directly within Claude Desktop, including options like iMessage and filesystem access.
+Enjoy enterprise-ready security: Extensions use code signing, encrypted storage for sensitive data like API keys, and enterprise policy controls.
+To explore desktop extensions, navigate to Settings > Extensions within the Claude Desktop app after installation.
+Note: We’re building a directory of desktop extensions – if you’re a developer hoping to add an extension you built to the directory, complete our desktop extensions interest form to share more information with us.
+Read more about desktop extensions in our Getting Started with Local MCP Servers on Claude Desktop article.
+Claude Cowork
+Claude Cowork is available for all paid plans (Pro, Max, Team, Enterprise) using the Claude Desktop app.
+Users on paid Claude plans can access Cowork in Claude Desktop. Cowork brings Claude Code's agentic capabilities to a visual interface, allowing you to hand off complex, multi-step tasks without using a terminal.
+With Cowork, Claude can:
+Access your local files directly without manual uploads.
+Work on long-running tasks like research synthesis, file organization, and document generation.
+Coordinate parallel workstreams for complex projects.
+Deliver professional outputs like spreadsheets with working formulas and formatted presentations.
+Cowork runs code in an isolated virtual machine on your computer. File reads and writes are limited to folders you connect, and network access follows your egress settings.
+To learn more, see Get started with Cowork.
+
+[SOURCE: https://support.claude.com/en/articles/10065434-using-dictation-on-claude-mobile]
+Dictation is currently available for users on free, Pro, and Team plans
+Dictation allows you to speak your prompts instead of typing them when using Claude for iOS or Android.
+Getting started
+Open Claude for iOS or Android.
+Start a new chat with Claude.
+Tap the microphone icon on the right side of the chat input field.
+If this is your first time using dictation, you'll need to select your preferred language. You can change this later in Settings.
+Dictate your prompt.
+Tap the arrow icon to send your prompt.
+To cancel without sending, tap the "X" icon.
+Your prompt will automatically appear as text in the chat window. Claude will respond to your prompt in text format.
+Supported languages
+Dictation is currently available in these languages:
+English
+French
+German
+Hindi
+Italian
+Japanese
+Korean
+Portuguese
+Russian
+Spanish
+Turkish
+Ukrainian
+Changing your language settings
+To change your speech input language:
+Tap your initials in the upper right corner.
+Select “Speech Input Language.”
+Choose your preferred language from the dropdown.
+Data privacy
+After converting your speech input to text, we will delete your audio recording. We will not retain a copy of your speech input or use it for training our generative models.
+Learn more about our privacy practices by visiting our Privacy Policy and Privacy Center.
+
+[SOURCE: https://support.claude.com/en/articles/10166901-use-google-workspace-connectors]
+Connect your Gmail, Google Calendar, and Google Drive to Claude so you can search emails, manage your calendar, work with documents, and save files—all without leaving the conversation.
+Google Workspace connectors (Gmail, Google Calendar, and Google Drive) are available for all users on Claude and Claude Desktop.
+For Team and Enterprise plans, an Owner or Primary Owner must enable these connectors at the organization level before individual users can authenticate. For setup instructions, read Use connectors to extend Claude's capabilities.
+What you can do
+Gmail
+Search and read emails using natural language queries
+Draft emails with proper formatting and context — Claude creates drafts in your Gmail account, but cannot send emails on your behalf
+Access email metadata, including attachment metadata (not attachment content)
+Manage email organization with labels and threads
+List saved drafts in your Gmail account
+Google Calendar
+View events and calendars, including shared calendars you have access to
+Create, update, and delete events with full customization
+Find mutual availability across attendees
+Manage attendee lists and respond to invitations (accept, decline, or tentative)
+Set up recurring meetings
+Google Drive
+Search and retrieve Google Docs from your Drive
+Add Google Docs directly to chats and projects by pasting URLs or selecting from recent documents
+View file permissions and list recent changes to your Drive
+Save Claude-generated files directly to your Drive (requires code execution and file creation to be enabled)
+Note: Claude extracts text content only from Google Drive files. Images embedded in documents are not processed.
+How to use the connectors
+Ask Claude a question that requires access to your Gmail, Calendar, or Drive. Claude automatically detects which tools it needs and uses them to respond. Each action Claude takes on your behalf requires your explicit approval.
+Claude's response includes citations indicating which emails, calendar events, or documents were used as sources, with links to the originals when available. You can ask follow-up questions to dig deeper into any source.
+Add Google Drive files to chats
+Click the plus sign in the chat interface.
+Select "Add from Google Drive."
+Search through your recently accessed documents or paste the document's URL.
+When you send your message, Claude accesses and processes the document to inform its response.
+You can add multiple files to a single chat to give Claude comprehensive context. The files must fit within the conversation's context window.
+Add Google Drive files to projects
+The Google Drive connector is only available when adding to Files in private projects. This option will be disabled for shared projects.
+Open your project and find the Files section.
+Click the "+" button to add files.
+Select "Drive."
+Search through your recently accessed documents or paste the document's URL.
+Your document is added to your project knowledge for Claude to access when chatting in that project.
+Google Docs added to chats and projects sync directly from Google Drive, so you're always working with the latest version.
+Managing individual connectors
+You can enable or disable specific connectors from below the chat interface:
+Click the plus sign in the chat interface.
+Hover over "Connectors."
+Toggle individual connectors on or off.
+Google Drive Cataloging (Enterprise)
+Google Drive Cataloging is only available for Enterprise plans.
+Enterprise users can enable Google Drive Cataloging to index their Drive content with RAG (Retrieval Augmented Generation). When enabled, Claude indexes your Google Drive documents to provide more accurate, contextual responses with direct citations to relevant sources — and reduces token usage by pulling only relevant content into your context.
+If cataloging is turned off, Claude uses the Google APIs to search through your Drive data directly.
+Supported file types for cataloging
+Google Docs (text extraction only, up to 10MB).
+Enable Google Drive Cataloging
+For admins:
+Navigate to Organization settings > Capabilities.
+Locate Google Drive cataloging under Data sources.
+Toggle this on and follow the instructions to authenticate.
+For individual users (after an admin enables the feature):
+Click the plus sign in the chat interface.
+Toggle Drive search on.
+If this is your first time using this feature, you'll be redirected to Google to authenticate.
+How cataloging works
+Once enabled, Claude indexes your Google Docs and uses that index during conversations to provide relevant context and citations. Claude periodically re-indexes documents that have changed and de-indexes documents that have been deleted. It may take several hours for Claude to recognize updates or deletions.
+Cataloging data retention
+Indexed data for a deleted file is removed within one hour of the file being deleted.
+When an admin turns off cataloging, all indexed data for the organization is deleted within six hours.
+Privacy and data handling
+You must authenticate directly with your Google account before using these connectors.
+On Team and Enterprise plans, an Owner or Primary Owner must enable connectors at the account level before individual users can authenticate.
+Claude can only access the Gmail, Calendar, and Drive data for the Google account you've connected.
+Claude only accesses your data when you explicitly ask a question or request an action requiring this information, and retrieves the minimum information needed.
+Claude mirrors your existing permissions — you cannot access information you don't already have access to in Google Workspace.
+Data retrieved while using connectors is stored on Anthropic servers, protected by Anthropic's security infrastructure (see our Trust Center for details). This data is retained with its associated chat, so you can delete any retrieved data by deleting the chat.
+We do not train our models on your Gmail or Calendar connector data, ensuring your private information remains private.
+Note: If you are using our consumer products (e.g. Claude Free, Pro, and Max ( when using Claude Code with those accounts) and you have chosen to allow us to use your chats and coding sessions for model training, then any content you copy/paste from your Gmail or Calendar or Claude's responses which include specific information from these connectors may be used to improve our models. For more information, refer to Is my data used for model training?
+Each user's Google Drive Cataloging index is private — no other users can access it, even within the same organization. Each index is unique to a user/organization pair, and fully respects your underlying access controls and permissions.
+Data is encrypted at rest and in transit.
+A note on Gmail permissions
+During authentication, Google's OAuth screen mentions email sending permissions. Claude only reads emails and creates drafts with your explicit approval. The send function is not enabled — all emails must be sent manually through your Gmail account.
+Current limitations
+Attachment content is not directly accessible through Gmail (metadata only).
+Claude cannot see images embedded in documents, emails, or presentations.
+Some advanced Gmail filters may not be supported.
+Complex queries may require multiple API calls.
+Rate limits apply per Google's API quotas.
+Performance may vary for large mailboxes.
+Troubleshooting
+Reconnecting your Google account
+If you see the error "Please try again. You may need to reconnect with your Google Drive account," follow these steps:
+Navigate to Customize > Connectors.
+Find your Google connector and click on it to view the details.
+Click the "Disconnect" button.
+Click "Disconnect" in the confirmation message.
+The next time you use a Google Workspace feature in your chat, you'll be redirected to Google to re-authenticate.
+If you're still having trouble, disconnect from your Google account settings at myaccount.google.com/connections. Search for the Claude connection, click into the settings, and choose "Delete all connections."
+Google Workspace admin configuration
+If your organization uses Google Workspace and the connectors aren't working (you may see the message "Access blocked: your institution's admin needs to review Claude for Google Drive"), your Google Workspace admin may need to allow Claude as a trusted application:
+Go to admin.google.com
+Navigate to Security > Access and data control > API controls > Manage third-party app access.
+Click "Add app," then select "OAuth App Name."
+Search for "Claude" and set it as "Trusted."
+Wait approximately 15 minutes for Google's policy to propagate, then try connecting again.
+Frequently asked questions
+What happens if I update a Google Doc after adding it to a chat?
+The document continues to sync with the most up-to-date version in Google Drive.
+Can I add multiple files to a single chat?
+Yes. You can add multiple Google Drive files to provide Claude with comprehensive context. The documents must fit within the conversation's context window.
+What happens if I lose access to a document?
+You won't be able to view its contents in conversations where it was previously added. The document preview is removed, but the conversation history is maintained.
+Does Claude have access to images, comments, or suggestions in Google Docs?
+No. Claude extracts the main text content only and cannot see images, comments, or suggestions.
+Can Claude send emails on my behalf?
+No. Claude can create email drafts, but all emails must be sent manually through your Gmail account.
+Can I opt out of using these connectors?
+On Team and Enterprise plans, Owners and Primary Owners can disable Google Workspace connectors for their organization in Organization settings > Connectors. Individual users can also disable specific tools from the chat interface.
+Who has access to my Google Drive Cataloging index?
+Only you. Your index includes only documents you have access to, and no one else can access it—even members of the same organization. If you disconnect your Google account from Claude, your index is deleted.
+Browse all available connectors in the Connectors Directory.
+
+[SOURCE: https://support.claude.com/en/articles/10167454-using-the-github-integration]
+For more information on enabling GitHub within your account, see Connect a service to Claude.
+Connect your GitHub repositories directly to Claude to provide comprehensive context for your software development tasks. You can easily add repositories by selecting them from a list, helping Claude better understand and assist with your codebase.
+How to add GitHub repositories
+Note: If you're currently unauthenticated with GitHub, you'll be redirected to GitHub to authenticate before you can use this integration.
+Chats
+Click the "+" button on the lower left corner of the chat interface.
+Select "Add from GitHub" from the drop-down.
+Use the file browser to select specific files and folders.
+When you send your message, Claude will access and process the content to inform its response.
+Projects
+Click the "+" button in the upper right corner of your project knowledge section.
+Select "GitHub" from the drop-down.
+Search through your accessible repositories, or paste a repository URL.
+Use the file browser to select specific files and folders.
+Your selected content will be added to the project knowledge for Claude to access and process.
+You can use the "Sync" icon to ensure you're working with the most up-to-date version of your codebase.
+You can use the "Configure files" icon to modify which files and folders Claude analyzes.
+Connecting to private repositories
+If Claude cannot access a repository after you enter a valid URL, it most likely means you're attempting to connect Claude to a private repository:
+Follow the link to our GitHub App, where you can grant access to repos if you're a GitHub administrator, or send a request to your GitHub organization's administrators.
+Grant access yourself if you can: You can choose between letting Claude access all repos or specific ones.
+Request access if you don't have the necessary permissions: The administrators of your GitHub organization will receive an email notification about your request. Once they approve the request, you'll be able to sync and access the repository in Claude.
+Best Practices
+Start small: Begin by selecting a small subset of your codebase to analyze. This will help you get familiar with how Claude interprets and discusses your code.
+Iterate and refine: If Claude's initial response doesn't fully address your question, don't hesitate to ask follow-up questions or request clarification.
+Combine with human expertise: Use Claude's insights as a starting point for further investigation and discussion with your team. Please review Claude's work.
+Thoughtful file selection: When using "Configure files", be strategic about your selections. Include key files and directories that are central to your current task or project, but avoid selecting unnecessary files to keep within token limits and maintain focus.
+Regular updates: Remember to refresh your project's GitHub sync periodically to ensure Claude is working with the most up-to-date version of your codebase and especially before starting a new analysis or when you know there have been significant changes to your repo.
+Frequently Asked Questions
+Q: What information is retrieved from GitHub?
+A: Only files (names and contents) in a repo on a specific branch are synced. We do not retrieve commit history, PRs, or other metadata.
+Q: What happens if my repository is updated after adding it to a project?
+A: You can click "Sync now" to fetch the latest changes from your repository. This will update all previously selected files and folders.
+Q: Can I add multiple repositories to a single project or chat?
+A: Yes, you can add multiple repositories to provide Claude with comprehensive context for your development tasks. The repositories must fit within Claude's context window.
+Q: What happens if I lose access to a repository?
+A: If you lose access to a repository, you won't be able to view its contents in projects where it was previously added. The repository preview will be removed, though the conversation history will be maintained.
+Browse all available connectors in the Connectors Directory.
+
+[SOURCE: https://support.claude.com/en/articles/10181068-configure-and-use-styles]
+Styles allow you to customize how Claude communicates, helping you achieve more while working in a way that feels natural to you.
+Using preset styles
+Selecting a style
+Click the "Search and tools" menu in the lower left corner of the chat interface.
+Select "Use style."
+Click one of the four available preset styles in the menu.
+Claude will adapt its responses according to your selected style.
+Note: Switch between styles at any time during your conversation. Claude will use your current style selection for new messages, message edits, and retries.
+Available preset styles include:
+Normal: Default responses from Claude.
+Concise: Shorter and more direct responses.
+Formal: Clear and polished responses
+Explanatory: Educational responses for learning new concepts.
+Managing preset styles
+You can customize which preset styles appear in your menu:
+From the "Use style" dropdown, click "Create & edit styles."
+Select the preset style you want to hide from the "Customize your styles" modal.
+Click "Options" in the top-right corner.
+Select "Hide preset style."
+To unhide preset styles, click “Reset preset styles” in the bottom right corner of the "Customize your styles" modal.
+Note: While you can hide most preset styles, the Normal and Concise styles will always remain visible in your menu.
+Creating custom styles
+Method 1: Upload writing samples
+From the "Use style" dropdown, click "Create & edit styles."
+Click “Create custom style.”
+Select "Add Writing Example" to choose between uploading a file from your device, or pasting the text content directly
+Click "Create style"
+Claude will analyze your writing and generate a matching style
+Your writing samples help Claude understand and match your preferred communication approach. You can upload documents in various formats including pdf, doc, and txt files.
+Method 2: Describe your style
+From the "Use style" dropdown, click "Create & edit styles."
+Click “Create custom style" in the bottom left corner of the "Customize your styles" modal.
+Choose "Describe style instead."
+Select a starting point that best matches your goal.
+Claude will use the selected starting point to help create an effective style.
+Click on "Use custom instructions (advanced)" to provide your own specific style instructions that Claude will follow exactly.
+Click "Generate style."
+Managing your custom styles
+From the "Use style" dropdown, click "Create & edit styles" to:
+Reorder styles using the icon (:::) next to each style.
+From the "Create & edit styles" modal, click into individual styles to:
+Rename styles by clicking into the style name or options menu.
+Preview how the style affects Claude's responses.
+Delete styles you no longer need through the options menu.
+Edit style instructions to fine-tune Claude's responses.
+Editing styles can be done with Claude (“Edit Style”) or by clicking “Set Instructions Manually” in the options menu to edit the instructions directly.
+Tips for success
+Be specific when describing your desired communication style.
+Use the preview feature to ensure the style matches your expectations.
+Switch between styles based on different conversation needs.
+Consider your audience and purpose when selecting or creating styles.
+
+[SOURCE: https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features]
+Claude offers several ways to personalize your experience: profile instructions, project instructions, and styles. Each serves a different purpose in helping Claude better understand and meet your needs.
+Instructions for Claude
+Instructions are account-wide settings that help Claude understand your general instructions that Claude should consider in responses.
+To set your instructions:
+Click your initials in the lower left corner.
+Select "Settings."
+Under "Instructions for Claude," describe your instructions, such as:
+Your preferred approaches or methods
+Common terms or concepts you use
+Typical scenarios you encounter
+General communication instructions
+Any instructions you add here will be applied to all of your conversations with Claude.
+Project instructions
+Project instructions help Claude understand the specific context and requirements for a particular project. These instructions only apply to chats within that project.
+Projects are available to all users, including those with free Claude accounts. Free users can create a maximum of five projects.
+Use project instructions when you want to:
+Provide project-specific context
+Set guidelines for a particular workflow
+Establish requirements for a specific set of tasks
+Define roles or perspectives Claude should adopt within the project
+Project instructions are particularly useful when you're working on focused tasks or need Claude to maintain consistent context across multiple conversations within the same project.
+For detailed information on using projects, see our article on creating and managing projects.
+Styles
+Styles customize how Claude communicates with you. Unlike profile instructions and project instructions which provide context and guidance, styles focus specifically on how Claude formats and delivers its responses.
+Use styles when you want to:
+Adjust the tone and format of Claude's responses.
+Switch between different communication styles (e.g., concise for quick answers, explanatory for learning).
+Create custom communication patterns based on your own writing.
+For detailed information on using styles, see our article on configuring and using styles.
+Choosing the right feature
+Use profile instructions for account-wide settings that affect all your interactions with Claude.
+Use project instructions when you need specific guidance or context for a particular project (paid plans only).
+Use styles when you want to customize how Claude formats and delivers its responses.
+You can use these features independently or in combination to create the most effective experience for your needs.
+
+[SOURCE: https://support.claude.com/en/articles/10185996-how-to-change-your-pro-plan-from-monthly-to-annual-billing]
+Save on your Pro plan subscription by switching from monthly to annual billing. When you upgrade, any remaining time on your current monthly subscription will be credited to your new annual plan invoice.
+To switch from monthly to annual billing
+Navigate to Settings > Billing.
+Click "Adjust plan" next to your Pro subscription details.
+From the upgrade page, select "Get Pro annual plan"
+Review the annual price on the next screen.
+Click "Confirm subscription."
+What happens next?
+Your subscription billing period switches from monthly to annual immediately.
+Any unused time from your monthly subscription will be automatically credited to your first annual invoice. You’ll see this credit as a separate line item on your invoice.
+Your next billing date will be set to one year from the date you switch.
+You can cancel your subscription at any time from your billing settings. See How do I cancel my paid Claude subscription? for more information.
+
+[SOURCE: https://support.claude.com/en/articles/10186004-claude-console-roles-and-permissions]
+The Claude Console uses a role-based access system with six distinct roles: User, Claude Code User, Limited Developer, Developer, Billing, and Admin. Each role has specific permissions and capabilities designed to help teams manage their API access securely.
+Role types and permissions
+User
+Can only use Workbench
+Cannot view API keys, usage logs, or billing details
+Claude Code User
+Can use Workbench and Claude Code
+Can access Claude Code workspace in your org
+Limited Developer
+Can use Workbench and Claude Code
+Can manage API keys
+Can view usage and cost data
+Can manage vaults and credentials
+Developer
+Can use Workbench and Claude Code
+Can manage API keys
+Can view usage and cost data
+Can manage vaults and credentials
+Can view sessions traces
+Can download files
+Billing
+Can use Workbench
+Can manage billing details
+Can view usage and cost data
+Cannot access Claude Code workspace in your org
+Admin
+Can perform all actions available to User, Developer, and Billing roles
+Can manage users and their role assignments
+Can send events to active (non-archived) sessions
+Workspace-Level Permissions
+Organization Admins automatically receive Workspace Admin permissions in all Workspaces.
+Organization Billing role holders can view cost, usage, and limit values across all Workspaces.
+Organization-level roles serve as a baseline, while Workspace roles can grant additional permissions.
+For example, a User at the organization level can be granted Admin permissions within specific Workspaces
+Important Notes
+Removing an Admin or Billing role does not automatically update the billing email in our payment processor.
+To modify the primary billing email address or add additional billing contact emails, please contact our Support Team.
+
+[SOURCE: https://support.claude.com/en/articles/10263469-using-claude-app-intents-shortcuts-and-widgets-on-ios]
+The features described in this guide are available on iOS 18 and above.
+Claude for iOS supports multiple powerful features: the Claude widget, the "Analyze Photo with Claude" control, the "Ask Claude" App Intent, and the ability to use this intent within iOS Shortcuts. This guide will explain these features and show you how to make the most of them.
+Ask Claude Intent
+The "Ask Claude" intent is a standalone feature that lets you interact with Claude directly from:
+Spotlight search
+Siri
+The Share menu
+Any app that supports iOS intents
+You can use this intent on its own to quickly ask Claude questions or give it tasks without opening the Claude app. For example, you can:
+Select text and use the Share menu to send it directly to Claude
+Ask Siri to "Ask Claude” and it will prompt you for a message
+Type "Ask Claude" in Spotlight search to quickly send a query
+Using Ask Claude With Shortcuts
+While the "Ask Claude" intent is powerful on its own, you can also use it as a building block within the Shortcuts app to create more complex workflows. Shortcuts allow you to:
+Chain multiple "Ask Claude" actions together
+Combine Claude's capabilities with other apps and actions
+Create automated workflows
+Process Claude's responses in various ways
+Creating Your First Claude Shortcut
+There are many customizable workflows you can set up within the Shortcuts app. Let's look at an example of a brief but useful shortcut that helps you summarize text:
+Open the Shortcuts app on your iOS device
+Tap the "+" button to create a new shortcut
+Add the "Share" action and select your preferred input type
+Add the "Ask Claude" action
+In the "Ask Claude" action, create a prompt like: "Please summarize the following text: [Shortcut Input]"
+Name your shortcut (e.g., "Summarize with Claude")
+Optional: Add the shortcut to your Share Sheet for easy access
+Now you can select text anywhere in iOS, tap the Share button, and choose your "Summarize with Claude" shortcut to get an instant summary.
+When using "Ask Claude" intent and in shortcuts, the default model you see when opening the Claude app will be used.
+More information on setting up shortcuts on your iOS device can be found here.
+Note: When using the "Ask Claude" intent, messages to Claude will count towards your overall usage limit.
+Adding the Claude Widget
+The Claude widget provides quick access to chat and voice features directly from your Home Screen or Today View. The widget includes buttons for:
+Starting a new chat
+Instantly opening the app in dictation mode
+Taking a photo to share with Claude
+Add the Claude widget to your Home Screen
+From the Home Screen, touch and hold a widget or an empty area until the apps jiggle
+Tap Edit in the upper-left corner
+Tap Add Widget
+Search for and select Claude
+Tap Add Widget
+Tap Done
+To add the Claude widget to your Today View
+Swipe right from the Home Screen or Lock Screen, then follow the same steps as adding to the Home Screen.
+Using the Widget
+Tap the chat button to start a new conversation with Claude.
+Tap the microphone button to instantly open the app in dictation mode, allowing you to start speaking to Claude right away.
+Tap the camera button to take a photo and share it with Claude for analysis.
+Note: Like the "Ask Claude" intent, interactions started through the widget will count toward your usage limit.
+The Analyze Photo with Claude Control
+The "Analyze Photo with Claude" control lets you quickly send images to Claude for analysis directly from Control Center or your Lock Screen.
+Adding to Control Center
+Open Control Center (swipe down from the top-right corner on iPhones with Face ID, or swipe up from the bottom on iPhones with a Home button)
+Tap the Add button (plus sign) at the top left of Control Center to begin editing
+Tap "Add a Control" at the bottom of the screen to open the controls gallery
+Find and tap "Analyze Photo with Claude" to add it to Control Center
+You can rearrange its position by dragging it to your preferred location
+When finished, close Control Center by swiping up from the bottom center of the screen
+Once added, you can quickly access it from Control Center by swiping down from the top-right corner of the screen.
+More information on using and setting up controls via Control Center can be found here.
+Adding to Your Lock Screen
+On your Lock Screen, touch and hold until the customization screen appears
+Tap "Customize"
+Select the lock screen you want to modify
+Remove one of the controls at the bottom of the screen using the Remove button (minus sign), then tap the Add button (plus sign) to open the controls gallery
+From the available controls menu, scroll or search for "Analyze Photo with Claude"
+Tap to select it
+Tap "Done" to save your changes
+You can now quickly access the "Analyze Photo with Claude" control without needing to unlock your device or open the Claude app first.
+
+[SOURCE: https://support.claude.com/en/articles/10276682-important-considerations-before-enabling-single-sign-on-sso-and-jit-scim-provisioning]
+Before setting up SSO for your Claude or Claude Console organization, review this guide to understand key concepts, plan your approach, and complete any prerequisite steps.
+Understanding parent organizations
+Our single sign-on feature uses the concept of a "parent organization." This is an entity that stores SSO settings that can be shared across multiple Claude or Console organizations. Your plan type determines whether or not you have a parent organization by default:
+Plan type | Parent organization |
+Enterprise plan | Created automatically when the organization is set up |
+Team plan | Created when SSO is enabled for the first time |
+Claude Console | Not created automatically; requires action (see below) |
+Key things to know
+Domain verification is required before you can configure SSO. Domains are verified at the parent organization level—once verified, other parent organizations cannot claim the same domain.
+Multiple organizations can be linked to the same parent organization to share domain verification and SSO configuration. This is useful if you have both Claude (Team/Enterprise plans) and Console organizations.
+Each parent organization can only be linked to one Identity Provider. This means that every organization linked to a single parent organization must be managed through the same IdP.
+Enabling group mappings allows you to control which users are provisioned to which organizations under your parent, and with which roles. See Configure groups and assign users in your IdP for details.
+Parent organizations manage identity and access only—specifically, domain verification, SSO configuration, and user provisioning. Billing, invoicing, and usage tracking are handled at the individual organization level and aren't affected by parent organization relationships.
+What this means for you
+You will need to check the parent organization dynamic depending on your plan:
+If you have a Team or Enterprise plan: You can proceed directly to the Setting up single sign-on (SSO) guide. Your parent organization is already in place (or will be created when you enable SSO for Team plans).
+If you have a Claude Console organization and an existing Team or Enterprise plan: Your Console organization may already be linked to your Team or Enterprise parent organization. Check if you can access platform.claude.com/settings/identity. If so, this indicates that the org is linked to the parent organization and SSO is already configured. If not, an Owner on your Team or Enterprise plan can initiate a merge to link your Console organization (see Merge organizations below) to their parent organization and the existing SSO configuration.
+If you have a Claude Console organization without a Team or Enterprise plan: Contact our Sales team to request a parent organization for your Console account. Once we create your parent organization, you will see the Identity settings page in Claude Console and can proceed with SSO setup.
+Merge organizations
+Team or Enterprise organizations can invite other orgs to join an existing parent organization and share SSO configuration.
+Important: The Merge Organizations option is only available on Claude (claude.ai). Console organizations cannot initiate a merge—they must be invited by a Team or Enterprise organization.
+Requirements for merging
+The Team or Enterprise organization initiating the proposal must have verified domains in their parent organization.
+All members in the organization being invited must have email addresses matching those verified domains.
+An Admin (Console) or Owner (Claude) for the invited organization needs to approve the merge.
+To initiate a merge proposal
+Navigate to Organization settings > Organization and access.
+Click "Invite" under Merge Organizations.
+Select the organization you want to invite and click "Next."
+Review the member count and click "Invite."
+The merge proposal will be sent to the invited organization's Admins/Owners, with the email subject “Parent Organization Update: New Member Organization Proposed,” and must be approved within 14 days.
+Note: If the person initiating the merge is also an Admin/Owner in the invited organization, only one approval is required.
+To approve a merge proposal
+An organization Owner or Primary Owner needs to go to claude.ai/settings/join-proposal to accept the merge.
+Once a Console organization is merged, it will gain access to the Identity and access page, in the Organization settings, to configure SSO and provisioning settings.
+Authentication
+You'll find settings you can use to configure SSO in the Authentication section. This is where you configure the primary SSO connection and policies that apply across multiple joined Claude or Console organizations.
+Restrict new organization creation
+Once your organization's domains are verified, owners will see a Restrict organization creation toggle under Security on the Organization and access page. Toggle this on to prevent users from creating new Claude or Console organizations—including personal accounts—using any of your verified domains.
+Provisioning options
+Once SSO is configured, you can choose how users are provisioned to your organization.
+Provisioning method | Team plan | Enterprise plan | Console org |
+Invite only | ✓ | ✓ | ✓ |
+JIT | ✓ | ✓ | ✓ |
+SCIM | ✗ | ✓ | ✓* |
+*Note: Only Enterprise plan organizations can enable SCIM provisioning; if a Console organization is merged with a Team plan’s parent org, it will not have access to SCIM provisioning.
+For detailed information on how each provisioning method works, see Set up JIT or SCIM provisioning.
+What happens to existing users when SSO is enabled
+After enabling SSO for your organization, there are two distinct scenarios to consider for users who have individual accounts associated with your verified company domain:
+Users with existing Free/Pro/Team/Max accounts who ARE added to your SSO application
+These users will maintain access to their existing Free/Pro/Team/Max accounts. They will have the ability to toggle between the Team or Enterprise plan account and their previous accounts by clicking the profile icon with their initials in the bottom left corner.
+Users with existing Free/Pro/Team/Max accounts who are NOT added to your SSO application
+If "Require SSO for Claude" is NOT enabled: These users can still access their existing accounts using the "Continue with email" option.
+If "Require SSO for Claude" IS enabled: These users will be unable to access their existing Free/Pro/Team/Max accounts. Please note that these accounts are not deleted, but will be inaccessible as users are unable to log in via SSO.
+How to view existing Claude / Console accounts associated with your verified domain
+To view or download information about your verified domains and their usage across Claude organizations:
+Navigate to the Organization and access section in Claude (claude.ai/admin-settings/organization) or the Identity and access section in Console (platform.claude.com/settings/identity).
+Click “Domain memberships” in the Domains section.
+Review the information or download details in CSV or JSON format.
+Recommended steps before implementing SSO
+Communicate clearly with your team
+Notify all employees about the upcoming migration to SSO.
+Provide a clear timeline for when the change will occur.
+Advise employees who won't be added to the SSO application to save or export their conversation history if SSO will be enforced.
+Plan for a smooth transition
+Schedule the SSO implementation during a time that minimizes disruption.
+Ensure your IT team is prepared to support employees with the transition.
+Have a clear process in place for granting access to authorized users.
+If possible, implement both SSO and provisioning features at the same time.
+Taking time to test, communicate, and plan before enabling domain capture and SSO will help ensure a successful transition and positive experience for your organization.
+Next steps
+Once you've reviewed these considerations and completed any necessary prerequisite steps (such as merging organizations), proceed to Set up single sign-on (SSO) for detailed implementation instructions.
+
+[SOURCE: https://support.claude.com/en/articles/10280779-how-do-i-learn-more-about-amazon-and-anthropic-s-strategic-collaboration]
+Learn more by viewing this press release.
+Related Articles
+How do I get access to Claude in Amazon Bedrock?
+How can I learn more about Claude API pricing?
+How do I pay for my Claude API usage?
+How can I access the personal information that Anthropic has on my account?
+Where can I learn more about Anthropic's Privacy practices?
+
+[SOURCE: https://support.claude.com/en/articles/10280783-where-do-i-find-claude-in-amazon-bedrock-documentation]
+Visit the Claude in Amazon Bedrock user guide.Related ArticlesWhat is Amazon Bedrock?How do I get access to Claude in Amazon Bedrock?I use Claude in Amazon Bedrock. Who do I contact for customer support inquiries?What AWS Regions are Claude models available in Amazon Bedrock?Claude Code FAQ
+
+[SOURCE: https://support.claude.com/en/articles/10280791-what-aws-regions-are-claude-models-available-in-amazon-bedrock]
+Visit the Amazon Bedrock user guide to see the Claude models that are available by AWS Region in Amazon Bedrock.Related ArticlesWhat is Amazon Bedrock?How do I get access to Claude in Amazon Bedrock?I use Claude in Amazon Bedrock. Who do I contact for customer support inquiries?Where do I find Claude in Amazon Bedrock documentation?Public Sector FAQs
+
+[SOURCE: https://support.claude.com/en/articles/10302511-accessing-claude-app-on-ios-lock-screen-control-center-and-action-button]
+The features described in this guide are available on iOS 18 and above.
+Quickly access Claude app functionality from your Lock Screen, Control Center, or Action Button on iOS. This article will explain how to add the Claude app into these areas.
+Add Claude app to your Lock Screen
+Tap and hold your Lock Screen to open Customize Wallpaper
+Tap Customize
+Choose Lock Screen
+Click on an empty area on either of the two bottom circular slots
+Scroll to add “Open Claude”
+Click “Done” on the top right corner
+You’ll now be able to tap and hold to open the Claude app from your Lock Screen.
+Add Claude app to Control Center
+Swipe down from the upper right side of your screen to open the Control Center
+Tap & Hold to add a control
+Tap “Add a Control”
+Scroll to add “Open Claude”
+You’ll now be able to access the Claude app from your Control Center.
+Use the Action Button to Open Claude app
+Open the Settings app
+Go into the “Action Button” settings
+Swipe until you see "Controls"
+Click "Choose a Control..."
+Scroll to “Open Claude”
+Click back into Settings
+You’ll now be able to Hold to Open the Action Button to access the Claude app.
+
+[SOURCE: https://support.claude.com/en/articles/10310342-how-do-i-log-out-of-all-active-sessions]
+If you need to sign out of your Claude account across all devices, you can do this through Settings > Account on the web version of Claude. This is particularly useful if you've forgotten to log out on a shared device or suspect unauthorized access to your account.
+Note: This option is not currently available in the Claude mobile apps for iOS or Android.
+How long are sessions on the Claude web app?
+When you log in via claude.ai, this creates a session with a duration of 28 days. This determines how long you remain logged in to your Claude account if you are inactive on the web app. If you take any action on claude.ai, such as reloading the page, your session will be automatically refreshed every hour to 28 days from that point in time.
+How to log out of all active sessions
+Visit claude.ai in a web browser.
+Sign in to your account.
+Click on your initials in the lower left corner.
+Select "Settings" from the menu.
+Navigate to the "Account" section.
+Click the "Log Out" button.
+Confirm your choice when prompted.
+This action will immediately sign you out of your account across all devices where you were previously logged in, including:
+Web browsers
+Mobile devices
+Desktop applications
+To regain access to your account on any device, you'll need to authenticate again using either Google login or a login link sent to your email address.
+How to log out from Claude Code
+If you used your Claude account to authenticate into Claude Code, you can manage your authorization tokens by navigating to Settings > Claude Code. To remove a token and log out of Claude Code, click the trash can icon.
+Unable to access your account?
+If you're unable to sign into your account to log out of all sessions, contact our Support team by clicking on the message icon in the bottom right of any Help Center page. See How to Get Support for additional information.
+
+[SOURCE: https://support.claude.com/en/articles/10366376-how-can-i-delete-my-claude-console-account]
+Only Console Admins can request deletion. See Claude Console Roles and Permissions for a full overview of your role's capabilities.
+This article explains how a Claude Console Admin can delete their organization via Console settings. Note that deletion impacts all members of a Console organization.
+Before deletion
+Confirm which specific Console organization needs to be deleted.
+Deletion affects all users within the organization, so ensure they are notified prior to deletion.
+Back up any necessary data as this action cannot be reversed after seven days.
+How to delete your Console organization
+Log in to your Console Admin account.
+Navigate to Settings > Organization.
+Click the red “Delete organization” button.
+A Delete [your org name] modal will appear; click “Acknowledge & continue” to move forward.
+To confirm the deletion, type “delete [your org name]” as indicated in the modal to make the button clickable, then click “Delete this organization.”
+You will see an “Organization deleted” confirmation in the upper right corner of your screen.
+Frequently Asked Questions
+I accidentally deleted my Console organization – what should I do?
+If you followed the steps above to delete your Console organization but want to revert this action, our Support team can restore your account data within seven days of deletion. Please contact Support for further assistance.
+I have an outstanding balance; how can I delete my Console organization?
+If you have an outstanding balance, you will see a message during the deletion flow that prompts you to pay the balance first by routing you to Settings > Billing.
+You must pay this outstanding balance before you’re able to move forward with the deletion process.
+I’m seeing a message about contacting the Support team when I try to delete my Console organization.
+There are some scenarios where you will need to contact our team to delete your account. If this is the case, it will be noted when you try to delete your organization:
+If you are seeing this message, this indicates that your Console organization cannot be deleted via the self-service pathway.
+
+[SOURCE: https://support.claude.com/en/articles/10366389-how-can-i-advance-my-claude-api-usage-to-tier-2]
+To qualify for usage Tier 2, you'll need to purchase a cumulative total of $40 of API usage credits on your Claude Console account. Here's what you need to do:
+Log into your Console account.
+Go to your Console Billing page.
+Click on the "Buy credits" button.
+Add $40 in usage credits to your balance, either through a single purchase or multiple purchases totaling $40.
+After making this purchase, your account will automatically upgrade to usage Tier 2, increasing your monthly usage limit to $500. You're not allowed to deposit more than your monthly spend limit, which helps minimize the risk of overfunding your account.
+Refer to our Claude Docs to read more about rate limits and usage tiers.
+
+[SOURCE: https://support.claude.com/en/articles/10366421-how-does-claude-handle-mathematical-equations-and-calculations]
+Claude can process mathematical equations and perform calculations, but complex or mission-critical calculations should be verified using specialized mathematical software or manual methods.
+Claude can process mathematical equations and perform calculations, but complex or mission-critical calculations should be verified using specialized mathematical software or manual methods.
+
+[SOURCE: https://support.claude.com/en/articles/10366432-i-m-getting-an-api-connection-error-how-can-i-fix-it]
+This error usually indicates an issue on your end, potentially related to your firewall, network, or VPN. Try these steps:
+Check if there are any firewall rules or network restrictions blocking the connection to the Claude API endpoint.
+Configure your firewall or network settings to allow the connection.
+Ensure you're not using a VPN when running the request.
+If you need to contact our Support team for further assistance, you can do so by clicking on the message icon in the bottom right of our Help Center, or by clicking your initials in the lower left corner of your Claude Console account, then "Get help."
+
+[SOURCE: https://support.claude.com/en/articles/10366473-where-can-i-find-full-receipts-and-invoices-for-my-claude-api-and-console-payments]
+Invoices are visible to Console Billing and Admin roles.
+Follow these steps to view your Console invoices:
+Log in to the Console with an Admin or Billing role.
+Navigate to Console Settings > Billing.
+Find the Invoice history section.
+Click the "View" or "Download" button next to the invoice you want to open.
+Clicking "Download" will automatically start the file download.
+Clicking "View" opens a new Stripe tab where you can click "Download invoice."
+Additionally, after each purchase, we automatically send them to your registered billing email address.
+Expired credit grants will appear in the Invoice history section. For help accessing older receipts and invoices not available in the Claude Console, please contact our Support team.
+
+[SOURCE: https://support.claude.com/en/articles/10416553-official-anthropic-marketing-email-addresses]
+To help you identify legitimate marketing communications from Anthropic, all our marketing emails are sent from addresses ending in anthropic.com or claude.com. Below are the official email addresses we use for marketing communications:
+Please note that these addresses are outbound only with unmonitored inboxes.
+Concerned about an email you received? Visit our How to Get Support guide to understand your options for further assistance.
+
+[SOURCE: https://support.claude.com/en/articles/10440198-configure-custom-data-retention-controls-for-enterprise-plans]
+This feature is available to Enterprise plan customers. To set custom retention periods for your organization, you must have either a Primary Owner or Owner role.
+This article is about our commercial products such as Claude for Work and the Anthropic API. For our consumer products such as Claude Free, Pro, Max and when accounts from those plans use Claude Code, see here.
+Custom data retention controls allow organizations to manage how long Claude stores conversation and project data. This article explains how to set up and manage data retention periods for your organization.
+How data retention works
+Data retention is based on the last observed activity:
+For chats: Retention period starts from the time of the last message in the conversation.
+For projects: Retention period starts from the time the project was last updated (this includes chat creation or project knowledge base modifications).
+Note that your custom data retention periods set for projects will supersede your custom retention periods for any chats.
+The minimum retention period is 30 days, and each month is counted as 30 days. For example, a three-month retention period equals 90 days.
+What gets deleted
+When data reaches the end of its retention period:
+For chats: All chats (including chats within projects) and any artifacts within those chats will be deleted.
+For projects: All projects will be deleted, including any chats and artifacts within those projects.
+Important considerations
+Deletion occurs at midnight UTC on the scheduled day.
+By default, data is retained indefinitely unless a custom retention period is set.
+When you modify retention settings, any data that falls outside the new retention period will be deleted immediately upon saving.
+Data past its retention period will be permanently deleted and cannot be recovered.
+Setting up data retention
+To set custom retention periods:
+Log in to your Owner Enterprise plan account.
+Navigate to Organization settings > Data and Privacy.
+Set your desired retention period (minimum 30 days).
+Save your changes.
+Example retention calculation
+If a conversation’s last message is at 3PM UTC on March 1 with a 30-day retention period, the deletion will occur at midnight UTC on March 31.
+Monitoring retention-related activities
+All retention-related actions and changes are automatically tracked in audit logs. You can access these logs to monitor changes to retention settings and data deletion events.
+
+[SOURCE: https://support.claude.com/en/articles/10504844-manage-user-feedback-settings-on-team-and-enterprise-plans]
+As a Primary Owner or Owner of a Team or Enterprise plan, you can manage the ability for members of your organization to submit feedback to Anthropic via thumbs up / thumbs down.
+Navigate to Organization settings > Data and Privacy.
+Use the toggle to change the Rate chats setting for your organization:
+More information on how Anthropic collects, uses, and stores feedback data can be found in our Privacy Center: How long do you store my organization’s data?
+
+[SOURCE: https://support.claude.com/en/articles/10504853-manage-user-feedback-settings-on-claude-console]
+As an Admin of your Claude Console account, you can manage the ability for members of your organization to submit feedback to Anthropic via thumbs up / thumbs down.
+To manage feedback for your Console organization:
+Navigate to Settings > Privacy controls.
+Toggle the feedback switch on or off.
+More information on how Anthropic collects, uses, and stores feedback data can be found in our Privacy Center: How long do you store my organization’s data?
+
+[SOURCE: https://support.claude.com/en/articles/10534883-using-the-claude-widget-on-android]
+The Claude Android widget is available on Android 8.0 Oreo and above.
+The Claude Android widget provides quick and convenient access to core features directly from your home screen, allowing you to start new chats, capture images, and use voice dictation with a single tap.
+Adding the Claude Widget
+The Claude widget puts Claude's key features right on your home screen. To add it:
+Touch and hold an empty area on your home screen
+Tap "Widgets"
+Find and tap "Claude"
+Drag the widget to your desired location
+Release to place it
+Optional: Drag the edges of the widget to resize it
+Widget Features
+The widget offers three quick-access buttons:
+A primary chat button (with Claude's spark icon) to start a new conversation
+A camera button for capturing and sharing images with Claude
+A microphone button for voice dictation
+Using the Widget
+Starting a Chat
+Tap the main chat button (with the spark icon) to instantly start a new conversation with Claude.
+Taking Photos
+Tap the camera button to start a new chat and immediately open your camera. You can capture an image and share it with Claude for analysis.
+Voice Dictation
+Tap the microphone button to start a new chat and begin voice dictation. The first time you use this feature, you'll see a brief explanation about how automatic recording works. You may also need to grant voice permissions if you haven't already done so.
+Note: All interactions started through the widget will count toward your usage limit.
+
+[SOURCE: https://support.claude.com/en/articles/10574485-using-extended-thinking]
+Extended thinking mode allows Claude (Claude 4 models and Claude 3.7 Sonnet) to spend more time breaking down problems, planning solutions, and exploring different approaches before responding. This article explains how to use this feature and when it's most beneficial.
+How to use extended thinking mode
+Enabling extended thinking
+Click the model selector in the chat interface.
+Ensure you have selected a Claude 4 model from the dropdown.
+Click the “Search and tools” button on the lower left of your chat interface.
+Switch the "Extended thinking" toggle on.
+Note: If you’ve started chatting without extended thinking, toggling this on will start a new chat (and vice versa).
+Viewing Claude's thought process
+When extended thinking is enabled, you'll see:
+A "Thinking" indicator with a timer showing how long Claude has been processing.
+An expandable "Thinking" section above Claude's response.
+Click the "Thinking" section to view Claude's thought process summary and problem-solving approach.
+Switching back to normal mode
+Click the “Search and tools” button on the lower left of your chat interface.
+Switch the "Extended thinking" toggle on.
+Incomplete thought processes
+Occasionally, you may notice that Claude's thinking stops before it's complete, with a message stating that the rest of Claude's thought process is not available.
+This happens when Claude's thinking involves information our safety systems have identified as potentially posing an elevated risk of harm or misuse per our Usage Policy.
+If the incomplete thought process affects Claude's ability to help with your request, you can try reframing your prompt to help Claude approach the problem from a different angle.
+When to use extended thinking
+Extended thinking mode is particularly valuable for:
+Complex problem-solving
+Mathematical calculations and proofs
+Physics problems
+Competition-level coding challenges
+In-depth analysis of complex topics
+Detailed planning and analysis
+Comprehensive project planning
+Detailed document analysis
+Multi-step technical problems
+Other complex questions
+When to chat without extended thinking
+Simple questions and everyday conversations
+Basic information requests
+General writing tasks
+Tips for using extended thinking mode
+Be specific: Clearly state your problem or question to help Claude focus its extended thinking time effectively
+Review the thought process: Expand the thinking section to understand how Claude arrived at its conclusion, which can be valuable for learning and verification
+Consider time trade-offs: While extended thinking can provide more thorough responses, it takes longer. Choose this mode when the additional analysis time will truly benefit your task
+
+[SOURCE: https://support.claude.com/en/articles/10593882-sharing-and-unsharing-chats]
+Learn how to create shareable links to your chats with Claude. While chats are always private by default, you can easily create snapshots of your conversations to share via direct link. This guide walks you through the process of sharing and unsharing chats.
+Sharing Chats
+To share a chat:
+Click the "Share" button in the upper right corner of your chat.
+Click the "Share" button in the pop out to create a shareable link.
+Once a chat has been shared, anyone with the link can view the chat snapshot. The chat snapshot includes all messages that were sent prior to sharing the chat, including any artifacts. All messages sent after sharing a chat will remain private by default. However, if you unshare the chat and share it again, the snapshot will be updated to include any new messages.
+Note: Users on Team and Enterprise plans can only share chats with other members of the same organization, not publicly. Read more here: Project visibility and sharing.
+Sharing Chats with Files or MCP Integrations
+When sharing chats that include uploaded files or MCP (Model Context Protocol) integrations, it's important to understand what information is included in the shared snapshot.
+Attached files: If you share a chat that contains an attached file, the file itself is not included in the shared snapshot and remains private. Only the conversation and Claude's responses will be visible to anyone with the link.
+MCP tool calls: When sharing chats that use MCP integrations, the raw data retrieved from MCP tool calls remains hidden in the shared snapshot. Only the final chat output and conversation will be visible to viewers. The underlying tool call data stays private.
+This ensures that sensitive information from your files and connected tools is protected, even when you share a chat snapshot.
+Unsharing Chats
+To unshare a chat:
+Navigate to the "Share" menu.
+Click the visibility dropdown.
+Change the chat from "Public" to "Private" to disable the direct link.
+Managing Shared Chats
+Users on free, Pro, or Max plans can review a log of shared chats by navigating to Settings > Privacy. Find the Privacy settings section and click “Manage” next to Shared chats:
+This will open a Shared chats modal listing the title, date shared, and link to each chat, allowing you to easily review and access all your previously-shared content. From here, you also have the option to click “Unshare” next to each listed chat to revoke access to the last snapshot you shared:
+If you don’t have any shared chat snapshots, the Shared chats modal will show “No shared content found”:
+
+[SOURCE: https://support.claude.com/en/articles/10684626-enabling-and-using-web-search]
+You can have Claude search the internet to provide you with up-to-date information and insights when using the following models:
+Opus 4.7
+Sonnet 4.6
+Opus 4.6
+Opus 4.5
+Haiku 4.5
+Sonnet 4.5
+Web search expands Claude's knowledge with real-time data, helping you make better-informed decisions with current information.
+To access this feature on a Team or Enterprise plan account:
+An Owner or Primary Owner must first enable web search for the entire workspace. This can be found in Admin settings > Capabilities:
+Once this is enabled at the workspace level, any member of the organization can switch it on while starting a chat by clicking the “+” button in the lower left corner of the chat window and selecting “Web search." Users can toggle this off for chats that don’t require web search capabilities.
+How to enable web search in a chat
+Click on the slider icon in your chat input interface.
+Locate Web search in the dropdown.
+Switch the toggle on.
+You can disable the feature at any time by following the same steps and turning the toggle off.
+How web search works
+When you ask about topics that benefit from current information, Claude invokes a search tool to inform and ground its generated responses with content from the live web. Every response includes citations, so you can easily verify sources yourself.
+During a search
+When Claude searches the web:
+You'll see an indicator that Claude is searching the web.
+Claude processes multiple sources to find relevant content.
+Claude provides a conversational response that includes:
+Direct citations to sources
+Source links for further reading
+Relevant quotes when appropriate
+Web fetch and direct links
+When “Web search” is toggled on, Claude can also retrieve content directly from web pages when provided with specific URLs. This feature, called web fetch, allows Claude to access and analyze the full content of articles, blog posts, and other web pages you want to discuss.
+Important note for free Claude accounts: When you provide Claude with a direct link to a long article or document and ask it to analyze or summarize the contents, the entire article is retrieved into Claude's context window. This can consume a significant portion of your usage capacity, especially for lengthy content. For example, asking Claude to summarize a 10,000-word article will use substantially more of your context window than a regular web search query.
+Image results
+When web search is enabled, Claude can also search for and display images directly in your conversation. You don't need to enable a separate setting — image results are part of web search.
+For example, you might ask Claude to:
+Show you what a recipe looks like before you start cooking
+Find photos of a product you're considering
+Help identify a plant, insect, or object by searching for visual matches
+Compare what similar items look like side by side
+Claude selects images from web search results, powered by Bing, and displays them alongside its text response. Each image includes a source link so you can visit the original page for more details.
+Image search is powered by Bing (https://www.microsoft.com/en-us/privacy/privacystatement).
+Claude can also display interactive content in search results. For more detailed information, see here: Visual and interactive content.
+Managing usage on free Claude accounts
+As a free user, you have daily usage limits for Claude. Since web search and fetch both contribute to these limits, here are some tips to make the most of your capacity:
+Be mindful of direct links: Before asking Claude to analyze a long article via its URL, consider whether you need the full analysis or just key points.
+Toggle web search off when not needed: If you're having a conversation that doesn't require current information, disable web search to conserve your usage.
+Use web search strategically: Focus on queries where up-to-date information is essential.
+To disable web search and conserve your capacity:
+Click on the slider icon in the lower left corner of your chat input.
+Find Web search in the dropdown.
+Toggle it off.
+You can re-enable it anytime you need current information.
+Tips for effective use
+Ask about recent information: If you ask questions like "Are there any upcoming meteor showers?" or "What are the latest developments in quantum computing?", Claude will search the web for current data.
+Specify in your prompt:
+If you want to ensure that Claude uses web search, include "Search the web" or "Use web search" in your prompt to Claude.
+You can also instruct Claude not to use web search in the prompt.
+Request multiple sources: Claude can gather and synthesize information from various sources to give you a comprehensive view.
+Verify important information: While Claude strives for accuracy:
+Cross-reference cited sources to understand the full picture.
+Use authoritative sources for critical decisions.
+Limitations
+Search availability may vary based on connectivity.
+Occasionally, website links may not function.
+Claude may use your location (inferred from your IP address) when responding to a request for localized results.
+Search times may vary based on query complexity.
+Usage of web search and web fetch counts toward your daily limits.
+Support
+For web search questions or support, please visit our Online Safety Contacts page.
+For content removal requests, please visit our Blocking and Removing Content from Claude page.
+
+[SOURCE: https://support.claude.com/en/articles/10684638-reporting-blocking-and-removing-content-from-claude]
+Anthropic supports a variety of ways to allow people to control their content and personal information. As a site owner, you can control what shows up in Claude outputs that use web search. As a user or member of the public, you can report problematic content that another user shares publicly or that you receive in a Claude output. For each type of concern, follow the reporting instructions below.
+Please note, we reserve the right to suspend users who frequently provide manifestly illegal content and suspend the processing of notices for users who frequently submit notices which are manifestly unfounded. We will provide a warning before suspension.
+How to report safety issues
+We welcome reports concerning safety issues so that we can enhance the safety and harmlessness of our models. We would also like to hear from you if you identify our safety mechanisms causing any user experience issues. Please report such issues to [email protected] with enough detail for us to replicate the issue.
+Help us improve AI safety by reporting universal jailbreaks
+This form allows you to submit universal jailbreaks for ASL-3 uses of concern (meaning elicit information related to biological threats) that you've identified. Universal jailbreaks are techniques that allow users to consistently bypass safety measures across multiple harmful queries. Thank you very much for helping us to keep Anthropic safe.
+How to block or remove content
+Blocking or removing websites from Claude web search
+Remove content from your site | Applicable: all content types
+Removing content from your site is the best way to ensure that it won't appear in Claude outputs when Claude searches the web. |
+Password-protect your files | Applicable: all content types
+If you have confidential or private content on your site, you need to password protect it to ensure only authorized users can access it. This will also prevent that content from appearing in Claude outputs that rely on web search, or if it already appears, it will eventually remove that content from our search results. |
+| Applicable: all content types
+The |
+Disallow crawling with robots.txt | Applicable: images and video
+Our search partners only index images and videos that their bots are allowed to crawl. To prevent them from accessing your media files, use robots.txt rules to block the files. |
+Disallow Anthropic’s Bots | Applicable: all content types
+Follow the instructions here. |
+Block access to a URL already appearing in Claude outputs
+| Applicable: all content types
+Submit a request to [email protected], including information necessary to prove you own the URL, which can be: an ICANN registration, WHOIS lookup result, domain registration payment receipt, SSL certificate, or use of a domain-specific email address. |
+Blocking or removing content from shared Claude content
+Report content in-product
+| Applicable: all content within a shared Claude conversation
+Use the “report” button on the shared content. |
+Report content through our standalone reporting form | Applicable: all content within a shared Claude conversation
+Please report it through this form. |
+
+[SOURCE: https://support.claude.com/en/articles/10722177-sharing-prompts-in-the-claude-console]
+The prompt sharing feature enables teams to collaborate on prompt development within the Claude Console. This feature allows workspace members to share, edit, and iterate on prompts together, maintaining a clear revision history attributed to the specific contributors.
+Sharing a Prompt
+Create a prompt in the Workbench within your desired workspace.
+Click on the prompt title at the top of the page.
+Select "Share" from the dropdown menu:
+Change the access settings from "Private" to "Shared."
+Click the "Copy link" button that appears:
+Share the link with members of your workspace.
+Note: Shared prompts can be viewed and edited by any workspace member with the direct link.
+Collaborating on Shared Prompts
+Editing
+When working on a shared prompt:
+Any workspace member can make edits to the prompt.
+Each edit is saved as a new revision.
+Authorship is tracked for each revision.
+All revisions remain accessible through the version history.
+Note: If a collaborator saves changes to the prompt while you are viewing it, you will be prompted with a message to “Go to the Latest Version,” where all their changes will be reflected.
+Viewing Version History
+To see previous versions of a prompt:
+Click on the prompt title.
+Select "Version history" from the dropdown:
+Choose the specific version you want to view from the list.
+Note: Past versions cannot be edited. To restore the prompt to a previous version, select the version from the version history list, and click the “Restore” button in the pop up.
+Unsharing a Prompt
+Click on the prompt title at the top of the page.
+Select "Share" from the dropdown menu.
+Change the access settings from "Shared" to "Private":
+Note: Unsharing immediately disables access via the direct link. Anyone that the link was previously shared with will no longer be able to view the prompt.
+
+[SOURCE: https://support.claude.com/en/articles/10769299-how-to-use-claude-in-your-preferred-language]
+Claude is available in multiple languages on web and desktop applications.
+Supported Languages
+English
+French
+German
+Hindi
+Indonesian
+Italian
+Japanese
+Korean
+Portuguese (Brazilian)
+Spanish (Latin America)
+Spanish (Spain)
+Changing your language setting
+On Web and Desktop
+Click your profile icon in the lower left corner.
+Go to the "Language" section.
+Choose your preferred language.
+The interface will update automatically.
+Note: Even if you've changed your language settings, you can still chat with Claude in any language. Claude will converse with you in the language you use.
+
+[SOURCE: https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop]
+The Model Context Protocol (MCP) is an open protocol that enables seamless integration between LLM applications and external data sources and tools. With the introduction of desktop extensions, installing and managing local MCP servers has become significantly easier.
+Desktop Extensions
+Desktop extensions provide a streamlined way to install and manage local MCP servers through single-click installable packages. Instead of manually configuring JSON files and managing dependencies, you can now install local MCP servers on your computer as easily as browser extensions.
+Note: We’re building a directory of desktop extensions – if you’re a developer hoping to add an extension you built to the directory, complete our desktop extensions interest form to share more information with us.
+Installing desktop extensions from the directory
+Navigate to Settings > Extensions on Claude Desktop.
+Click “Browse extensions” to view our directory and click on any Anthropic-reviewed tools you want to use. Click "Install" on your desired extension.
+Configure any required settings (like API keys) through the user-friendly interface.
+The extension will automatically be available in your conversations.
+Installing custom desktop extensions
+Navigate to Settings > Extensions on Claude Desktop.
+Click “Advanced settings” and find the Extension Developer section.
+Click “Install Extension…”
+Select the .mcpb file and follow the prompts to install.
+Admin Controls for Desktop Extensions
+Owners and Primary Owners of Team and Enterprise plans can manage team access to desktop extensions using two controls:
+Enable or disable public desktop extensions depending on your organization’s security standards.
+Upload custom desktop extensions and make them available to your team for one-click install.
+These controls allow organizations to fully customize their registries by adding only the extensions the team needs to access, and removing any others.
+Enabling/disabling specific extensions on Team and Enterprise plans
+Owners and Primary Owners of Team and Enterprise organizations can manage which desktop extensions are enabled for your organization and accessible to other members via Claude Desktop. See Enabling and using the desktop extension allowlist
+for specific instructions.
+Create and upload custom extensions for your organization
+Custom desktop extensions uploads allow Team and Enterprise plans to leverage organization-specific workflows that aren’t available in the public directory. After creating a custom desktop extension, Owners and Primary Owners can navigate to Settings > Extensions within Claude Desktop and click “Advanced settings” to access the Extension Developer section:
+Click “Install Extension…” and select the .mcpb file. Follow the prompts to install and configure your custom desktop extension. For more in-depth information, please refer to our desktop extension developer documentation.
+Enterprise Policy Controls
+Note: Enterprise policy controls at the user-machine level will override any in-app controls (blocklist and allowlist). If you want to use an in-app control, ensure isDesktopExtensionEnabled
+and isDesktopExtensionDirectoryEnabled
+are not set to "false" so the allowlist can populate the available registry.
+For controlling desktop extensions through system policies, please refer to our desktop enterprise configuration documentation.
+Troubleshooting desktop extension installation issues
+Extension won't install
+Ensure you're running the latest version of Claude Desktop.
+Check that the extension file isn't corrupted by re-downloading it.
+Verify you have sufficient disk space for the installation.
+Extension appears installed but tools aren't available
+Restart Claude Desktop to refresh the extension registry.
+Check the extension's configuration settings for missing required fields.
+Verify any API keys or authentication credentials are entered correctly.
+Extension configuration issues
+Navigate to Settings > Extensions and click on the extension to review its settings.
+Ensure all required configuration fields are completed.
+Check that file paths (if applicable) point to existing directories you have access to.
+Permission or security errors
+On macOS, check System Preferences > Security & Privacy if you receive security warnings.
+On Windows, ensure Claude Desktop has necessary permissions to access required directories.
+For enterprise environments, verify that desktop extensions are enabled through your organization's policies.
+Developer FAQ
+How do I check if my MCP servers are properly connected in Claude Desktop?
+Click the "+" button on bottom the chat box within Claude Desktop, then select "Connectors." This will show you connected MCP servers and their tools. Alternatively, you can visit Developer settings (under Desktop app) to see connection status and look at the logs for any MCP servers.
+How do I convert my existing MCP server to a desktop extension?
+Add a manifest.json file to your MCP server directory with the required metadata.
+Package it using the
+mcpb pack
+command.See the MCPB documentation for detailed instructions.
+What programming languages are supported for desktop extensions?
+Desktop extensions support Node.js, Python, and binary MCP servers. Claude Desktop includes a built-in Node.js environment, so Node.js installation isn't required.
+How do I handle sensitive configuration like API keys?
+Mark configuration fields as "sensitive": true in your manifest.json. Claude Desktop will automatically encrypt these values using the operating system's secure storage (Keychain on macOS, Credential Manager on Windows).
+Can I distribute my custom desktop extension privately?
+Yes, you can share .mcpb files directly with specific users or teams. For broader distribution, you can submit extensions to the official directory.
+How do I debug issues with my desktop extension?
+Enable debug logging in Claude Desktop settings, check the extension logs in the Extensions settings panel, and refer to the MCP debugging guide for protocol-specific troubleshooting.
+What happens when my extension needs updates?
+Extensions from the official directory update automatically by default. For privately distributed extensions, users will need to install updated .mcpb files manually.
+Interested in learning more about MCP?
+For more in-depth information on building your own MCP clients and servers, we recommend reviewing the following resources:
+MCP Quickstart Guide - A step-by-step tutorial perfect for getting started with basic MCP integration.
+Model Context Protocol Github - Contains the complete technical documentation, code examples, and implementation guides.
+Guide to debugging MCP integrations - Troubleshooting tips and solutions for common implementation challenges.
+If you need further guidance, visit our guide on How to Get Support for additional support options.
+
+[SOURCE: https://support.claude.com/en/articles/11049741-what-is-the-max-plan]
+This article is about paid Max plans for individual consumers. If you're part of an organization looking to use Claude with your team, refer to Team and Enterprise Plans.
+The Max plan is designed for users who collaborate with Claude frequently and need more usage to work on a variety of tasks. In addition to providing higher usage limits than the Pro plan, Max plan subscribers will also receive priority access to our newest features and models.
+Key benefits
+More usage capacity: Get 5x or 20x more usage than the Pro plan, depending on your selected tier.
+No more interruptions: Stay in flow when it matters most with higher usage limits that allow for deeper, more extensive work with Claude.
+Scale as needed: Choose the usage tier that matches your workflow, with the flexibility to adjust as your needs change.
+Priority access: Be among the first to experience new models, features, and products.
+Access to Claude Code: Use Claude Code for your terminal-based coding workflows with one unified subscription.
+Access to Cowork: Hand off complex, multi-step tasks to Claude in Claude Desktop. See this article for more information: Get started with Cowork.
+How much does the Max plan cost?
+Pricing tiers
+The Max plan is available in two tiers to match your usage needs:
+Max 5x: $100 per month
+Max 20x: $200 per month
+Note: These prices are for web subscriptions only. Mobile pricing may vary depending on your app platform.
+Price and plans are subject to change at Anthropic's discretion.
+Billing information
+The Max plan is currently available as a monthly subscription only.
+When upgrading from a lower to a higher tier, your account will be charged on a prorated basis for the remainder of your billing cycle.
+When moving from an annual Pro plan to a Max plan, if the remaining balance on your annual Pro plan is greater than your Max plan price, you will receive a credit to your account for the remaining balance. This credit will be applied to future subscription costs.
+To receive your credit, the billing address used to purchase your Max plan must be the same as your previous subscription’s billing address.
+If your billing address has changed, you will need to cancel your Pro subscription and wait for the subscription end date before signing up for a new Max subscription with a new billing address.
+How can I get a free or discounted Max plan?
+We do not offer standard discounted pricing any of our paid plans, including Max 5x and 20x plans. With that said, anyone in a supported location can access the free version of Claude by navigating to claude.ai and signing up using an email address.
+We occasionally run limited-time promotions, but we don't have any standing discounts available upon request. These promotional offers are typically announced through our official channels when available. If you're interested in potential future promotions, we recommend following our official social media accounts or signing up for our newsletter to be notified of any special offers. Our Support team cannot issue one-off discounts or coupons.
+Does the Max plan have any usage limits?
+Yes. The Max plan offers substantially higher usage compared to our Pro plan and is available in two tiers:
+Max 5x provides 5 times more usage per session than the Pro plan. This tier is ideal for frequent users who work with Claude on a variety of tasks.
+Max 20x provides 20 times more usage per session than the Pro plan. This tier is ideal for daily users who collaborate often with Claude for most tasks.
+Max plans also have two weekly usage limits: one that applies across all models and another for Sonnet models only. Both limits reset seven days after your session starts.
+In addition, to manage capacity and ensure fair access to all users, we may limit your usage in other ways, such as weekly and monthly caps or model and feature usage, at our discretion.
+For more information about usage and length limits, refer to Understanding usage and length limits. For guidance on using your Max capacity efficiently, we also have Usage limit best practices.
+
+[SOURCE: https://support.claude.com/en/articles/11049752-how-do-i-sign-up-for-the-max-plan]
+This article applies to individual consumers signing up for paid Max plans. If you're part of an organization looking to use Claude with your team, refer to Team and Enterprise Plans.
+Instructions for new users
+Visit claude.ai
+Create a new account
+During the onboarding process, select the Max plan option
+Choose your preferred usage tier (5x or 20x)
+Enter your payment information
+Confirm your subscription
+Instructions for existing free users
+Log in to your Claude account
+Go to Settings > Billing
+Select "Upgrade to Max"
+Choose your preferred usage tier (5x or 20x)
+Enter your payment information
+Confirm your subscription
+Instructions for existing Pro users
+Log in to your Claude account
+Go to Settings > Billing
+Select "Upgrade to Max"
+Choose your preferred usage tier (5x or 20x)
+Confirm your upgrade
+Your Pro plan will be upgraded to Max immediately, with billing adjusted on a prorated basis for the remainder of your current billing cycle.
+Note: When moving from an annual Pro plan to a Max plan, if the remaining balance on your annual Pro plan is greater than your Max plan price, you will receive a credit to your account for the remaining balance. This credit will be applied to future subscription costs.
+How does subscription renewal work for Max plans?
+After subscribing for a Max plan, your subscription will be set to automatically renew at the end of each billing period by default. This ensures uninterrupted access to Max features. However, you have the flexibility to cancel your paid plan at any time if you choose not to continue.
+
+[SOURCE: https://support.claude.com/en/articles/11049762-choosing-a-claude-plan]
+Use the following guide to determine which plan is right for you.
+Plan | Price | Billing Interval | Usage Capacity | Best For |
+Free | $0 | N/A | Occasional use | |
+Pro | $20/month $200/year | Monthly or annual | Regular use | |
+Max 5x | $100 | Monthly | Frequent users who work with Claude on a variety of tasks | |
+Max 20x | $200 | Monthly | Daily users who collaborate often with Claude for most tasks |
+The plans listed above are intended for individual users. Looking for a plan for your organization or company? Read more about our Team and Enterprise plans:
+
+[SOURCE: https://support.claude.com/en/articles/11088861-using-research-on-claude]
+Research is available for users with paid Claude plans (Pro, Max, Team, or Enterprise) using Claude on the web, Claude Desktop, or Claude Mobile.
+Research transforms how Claude finds and analyzes information. Claude operates agentically, conducting multiple searches that build on each other while determining exactly what to investigate next. It explores different angles of your question automatically and works through open questions systematically.
+With Research, Claude delivers thorough answers in minutes, complete with easy-to-check citations so you can trust Claude's findings.
+Important: You must have web search turned on for Research to function.
+How to enable or disable Research
+Find the “Research” button on the bottom left of your chat interface. If the button is white, Research is disabled. Click the “Research” button to enable the feature and turn the button blue. Click the button again to disable Research.
+Using Research
+Once Research is turned on, you can ask Claude a question. Claude will kick off the Research process across your internal context (such as Gmail, Google Calendar, and Google Docs when connected) and the web.
+To see an example of using Claude's Research feature to plan a team offsite, watch the video here: Using Research.
+FAQs
+I have the Research button on, but Claude doesn’t seem to be researching. What should I do?
+In this case, you can steer and prompt Claude to use Research by saying “Claude, please use the Research tool to…”
+I have the Research button on, and Research should be pulling against my internal documentation via the Google integrations I have turned on, but isn’t. What should I do?
+In this case, you should steer and prompt Claude to “Pull relevant context from [relevant internal knowledge source].”
+To see an overview of Claude's Research capabilities with the Google Workspace integration, watch the video here: Using Research and Google Workspace.
+Does Research count against usage limits differently than normal conversations?
+Research is subject to the same limits as standard Claude conversations. However, Research sessions can use up your limits faster due to Claude retrieving multiple sources and providing comprehensive responses.
